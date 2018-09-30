@@ -1,4 +1,6 @@
-## 成为一个独立健全的人
+<details>
+  <summary><b>成为一个独立健全的人</b></summary>
+
 - **历史(经历)**
   - [[张维尔(0 ～ 18)]]
   - [[Will/Beethoven/Hannibal(18 ～ 21)]]
@@ -26,6 +28,23 @@
 - **领土**
 - **外交(社交)**
 
-## 成为一个艺术家/科学家
-## 成为一个音乐家/心理学家/计算机科学家
-## 成为一个作曲家/心理咨询师/程序员
+</details>
+
+<details>
+  <summary><b>成为一个艺术家/科学家</b></summary>
+
+
+</details>
+
+<details>
+  <summary><b>成为一个音乐家/心理学家/计算机科学家</b></summary>
+
+
+</details>
+
+
+<details>
+  <summary><b>成为一个作曲家/心理咨询师/程序员</b></summary>
+
+
+</details>
